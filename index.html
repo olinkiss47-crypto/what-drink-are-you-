@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Какой ты напиток?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">sip.soul</div>
+      <button class="ghost-btn" data-scroll="#quiz">пройти тест</button>
+    </header>
+
+    <main>
+      <section class="hero panel panel-green">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">ТЕСТ-НАСТРОЕНИЕ</p>
+            <h1>КАКОЙ ТЫ<br>НАПИТОК?</h1>
+            <p class="hero-text">
+              Ответь на несколько вопросов
+              и узнай, кто ты сегодня — матча, кофе, лимонад, какао или игристое.
+            </p>
+          </div>
+
+          <div class="hero-art">
+            <div class="circle badge">5 результатов</div>
+            <div class="glass glass-a"></div>
+            <div class="glass glass-b"></div>
+            <div class="ice ice-1"></div>
+            <div class="ice ice-2"></div>
+            <div class="ice ice-3"></div>
+            <div class="circle center-cta" data-scroll="#about">узнать</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="panel panel-light about">
+        <div class="about-grid">
+          <div>
+            <p class="massive-title">ЧТО<br>ЭТО<br>ТАКОЕ?</p>
+          </div>
+          <div class="about-copy">
+            <p>
+              Это небольшой сайт-тест, где у каждого ответа есть настроение.
+              В конце ты получаешь результат с описанием своего вайба.
+            </p>
+            <p>
+              Визуал вдохновлён журнальной вёрсткой: крупная типографика,
+              мягкие цвета, большие блоки и декоративные формы.
+            </p>
+            <div class="mini-cards">
+              <article>
+                <span>01</span>
+                <h3>Быстро</h3>
+                <p>6 вопросов, 1 минута.</p>
+              </article>
+              <article>
+                <span>02</span>
+                <h3>Красиво</h3>
+                <p>Пастельный, модный, чистый стиль.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel-lilac story">
+        <div class="story-head">
+          <h2>НЕМНОГО<br>НАСТРОЕНИЯ</h2>
+          <div class="sticker">✦</div>
+        </div>
+        <div class="story-grid">
+          <div>
+            <p class="story-label">ТВОЙ РЕЗУЛЬТАТ ЗАВИСИТ ОТ ТОГО, ЧТО ТЕБЕ БЛИЖЕ:</p>
+            <ul class="mood-list">
+              <li>спокойствие или драйв</li>
+              <li>уют или праздник</li>
+              <li>мягкость или яркость</li>
+              <li>тишина или шумный вечер</li>
+            </ul>
+          </div>
+          <div class="story-note">
+            <p>
+              У каждого напитка здесь не вкус, а характер. Поэтому тест ощущается
+              как маленький эстетичный журнал про тебя.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="quiz" class="panel panel-pink quiz-section">
+        <div class="quiz-heading">
+          <p class="eyebrow dark">ТЕСТ</p>
+          <h2>ВЫБЕРИ СВОЁ<br>НАСТРОЕНИЕ</h2>
+        </div>
+
+        <form id="quizForm" class="quiz-form">
+          <div class="question-card">
+            <h3>1. Как тебе нравится начинать день?</h3>
+            <label><input type="radio" name="q1" value="matcha" required> Медленно, спокойно, с красивым ритуалом</label>
+            <label><input type="radio" name="q1" value="coffee"> Быстро и бодро, мне нужен заряд</label>
+            <label><input type="radio" name="q1" value="cocoa"> Уютно, без спешки, хочется тепла</label>
+            <label><input type="radio" name="q1" value="lemonade"> Легко и свежо, с хорошим настроением</label>
+            <label><input type="radio" name="q1" value="sparkling"> Красиво и эффектно, даже утро должно быть особенным</label>
+          </div>
+
+          <div class="question-card">
+            <h3>2. Какой у тебя идеальный вечер?</h3>
+            <label><input type="radio" name="q2" value="cocoa" required> Плед, фильм и домашняя атмосфера</label>
+            <label><input type="radio" name="q2" value="sparkling"> Нарядиться и пойти туда, где музыка и люди</label>
+            <label><input type="radio" name="q2" value="matcha"> Спокойная прогулка или время наедине с собой</label>
+            <label><input type="radio" name="q2" value="coffee"> Делать дела, встречаться, быть в движении</label>
+            <label><input type="radio" name="q2" value="lemonade"> Спонтанно поехать куда-то с друзьями</label>
+          </div>
+
+          <div class="question-card">
+            <h3>3. Какой цвет тебе ближе?</h3>
+            <label><input type="radio" name="q3" value="matcha" required> Нежно-зелёный</label>
+            <label><input type="radio" name="q3" value="sparkling"> Светлый блеск и шампань</label>
+            <label><input type="radio" name="q3" value="cocoa"> Кремовый, молочный, тёплый</label>
+            <label><input type="radio" name="q3" value="coffee"> Глубокий кофейный</label>
+            <label><input type="radio" name="q3" value="lemonade"> Солнечный жёлтый или цитрусовый</label>
+          </div>
+
+          <div class="question-card">
+            <h3>4. Что про тебя чаще всего говорят?</h3>
+            <label><input type="radio" name="q4" value="coffee" required> Ты очень энергичный(ая)</label>
+            <label><input type="radio" name="q4" value="cocoa"> С тобой спокойно и тепло</label>
+            <label><input type="radio" name="q4" value="lemonade"> Ты лёгкий(ая) и позитивный(ая)</label>
+            <label><input type="radio" name="q4" value="matcha"> Ты тонко всё чувствуешь</label>
+            <label><input type="radio" name="q4" value="sparkling"> Ты яркий(ая) и запоминающийся(аяся)</label>
+          </div>
+
+          <div class="question-card">
+            <h3>5. Какой стиль тебе ближе?</h3>
+            <label><input type="radio" name="q5" value="matcha" required> Минимализм и эстетика</label>
+            <label><input type="radio" name="q5" value="sparkling"> Блеск, акценты, эффектность</label>
+            <label><input type="radio" name="q5" value="coffee"> Городской темп и практичность</label>
+            <label><input type="radio" name="q5" value="cocoa"> Мягкость, комфорт, уютные вещи</label>
+            <label><input type="radio" name="q5" value="lemonade"> Яркость, лето, свобода</label>
+          </div>
+
+          <div class="question-card">
+            <h3>6. Что тебе сейчас ближе всего?</h3>
+            <label><input type="radio" name="q6" value="lemonade" required> Свежесть и перемены</label>
+            <label><input type="radio" name="q6" value="cocoa"> Забота о себе</label>
+            <label><input type="radio" name="q6" value="coffee"> Цели и продуктивность</label>
+            <label><input type="radio" name="q6" value="matcha"> Баланс и осознанность</label>
+            <label><input type="radio" name="q6" value="sparkling"> Эмоции и праздник</label>
+          </div>
+
+          <div class="quiz-actions">
+            <button type="submit" class="primary-btn">ПОКАЗАТЬ РЕЗУЛЬТАТ</button>
+            <button type="button" id="resetBtn" class="secondary-btn">СБРОСИТЬ</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="resultSection" class="panel panel-result hidden">
+        <div class="result-wrap">
+          <p class="eyebrow dark">РЕЗУЛЬТАТ</p>
+          <h2 id="resultTitle">ТЫ — МАТЧА</h2>
+          <p id="resultSubtitle" class="result-subtitle"></p>
+          <p id="resultDescription" class="result-description"></p>
+          <div class="result-tags" id="resultTags"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
